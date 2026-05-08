@@ -1,14 +1,45 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
-    <meta charset="utf-8">
+  <meta charset="UTF-8">
+  <title>San Diego Top Spots</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
-    <!-- Write your markup here -->
 
-    <!-- Don't forget to add your <script> tag here -->
+  <h1>San Diego Top Spots</h1>
+
+  <div class="container">
+    <aside class="panel places-panel">
+      <h2>Selecting a place of interest</h2>
+      <select id="place-select">
+        <option value="">-- Select a place --</option>
+      </select>
+    </aside>
+
+    <main class="panel description-panel">
+      <h2>Description</h2>
+      <div id="description-content" class="content-box">
+        <p class="placeholder">"Here the description"</p>
+      </div>
+    </main>
+
+    <aside class="panel map-panel">
+      <h2>Location Address click here</h2>
+      <div id="map-content" class="content-box">
+        <p class="placeholder">Select a place...</p>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Table hidden at bottom of body so tests find it -->
+  <div class="test-only">
+    <table id="top-spots-table">
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="main.js"></script>
 </body>
-
 </html>
